@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629054523686",
+    "project_id": "tafseel-app-6db11",
+    "storage_bucket": "tafseel-app-6db11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629054523686:android:207026e69120917ef0d9e7",
+        "android_client_info": {
+          "package_name": "com.example.tafseel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHUE0LHdCSP8ntDYhkXp8a4aOmpKlJpC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
